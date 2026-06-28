@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+output/
+test_input.jpg
+models/
+*.pth
+.env
+.venv/
+venv/
